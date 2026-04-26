@@ -1,0 +1,20 @@
+{
+  "name": "autoops-iot",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AIOps + CMDB + ITIL platform for IoT and infrastructure operations.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev:web": "npm run dev --workspace @autoops-iot/web",
+    "dev:api": "npm run dev --workspace @autoops-iot/api",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  }
+}
